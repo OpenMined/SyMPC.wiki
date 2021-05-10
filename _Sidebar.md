@@ -4,5 +4,10 @@
   - [Config](https://github.com/OpenMined/SyMPC/wiki/Config)
   - [Fixed Point Encoder](https://github.com/OpenMined/SyMPC/wiki/Fixed-Point-Encoder)
   - [Session](https://github.com/OpenMined/SyMPC/wiki/Session)
+    - [Protocol]
+       - [Beaver](https://github.com/OpenMined/SyMPC/wiki/Beaver)
+       - [Function Secret Sharing](https://github.com/OpenMined/SyMPC/wiki/Function-Secret-Sharing)
   - [Tensor](https://github.com/OpenMined/SyMPC/wiki/Tensor)
+    - [ShareTensor](https://github.com/OpenMined/SyMPC/wiki/ShareTensor)
+    - [MPCTensor](https://github.com/OpenMined/SyMPC/wiki/MPCTensor)
 - [Workflows](https://github.com/OpenMined/SyMPC/wiki/Workflows)
