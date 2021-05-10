@@ -1,3 +1,3 @@
 # SyMPC
 - [Tutorials]()
-- [A deep dive]()
+- [Building Blocks]()
