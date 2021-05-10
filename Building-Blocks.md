@@ -1,5 +1,5 @@
 ## Components
- - [Config] - TBD
+ - [Config](https://github.com/OpenMined/SyMPC/wiki/Config)
  - [Session] - TBD
- - [Fixed Precision Encoder] - TBD
+ - [Fixed Point Encoder](https://github.com/OpenMined/SyMPC/wiki/Fixed-Point-Encoder)
  - [Tensors] - TBD
