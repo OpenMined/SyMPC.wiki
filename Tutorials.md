@@ -1,5 +1,4 @@
-## Tutorials
-Some of the tutorials can be found in the SyMPC repository and others could be found in the Syft repository.
+SyMPC has a simple example in this repository and other tutorials could be found in the Syft repository.
 
 In SyMPC repo [this example](https://github.com/OpenMined/SyMPC/tree/main/examples).
 
