@@ -5,4 +5,4 @@ Information kept here:
 - encoder base
 
 Both those values are used for transforming a floating-point value to a fixed precision value.
-For more information regarding the encoding check [Fixed Precision Encoder]().
+For more information regarding the encoding check [Fixed Point Encoder]().
