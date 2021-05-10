@@ -1,3 +1,0 @@
-# SyMPC
-- [Tutorials]()
-- [Building Blocks]()
