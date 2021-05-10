@@ -3,6 +3,6 @@
 - [Building Blocks](https://github.com/OpenMined/SyMPC/wiki/Building-Blocks)
   - [Config](https://github.com/OpenMined/SyMPC/wiki/Config)
   - [Fixed Point Encoder](https://github.com/OpenMined/SyMPC/wiki/Fixed-Point-Encoder)
-  - [Session]
-  - [Tensor]
+  - [Session](https://github.com/OpenMined/SyMPC/wiki/Session)
+  - [Tensor](https://github.com/OpenMined/SyMPC/wiki/Tensor)
 - [Workflows](https://github.com/OpenMined/SyMPC/wiki/Workflows)
