@@ -1,6 +1,4 @@
-SyMPC has a simple example in this repository and other tutorials could be found in the Syft repository.
-
-In SyMPC repo [this example](https://github.com/OpenMined/SyMPC/tree/main/examples).
+SyMPC has an [example](https://github.com/OpenMined/SyMPC/tree/main/examples) in this repository and other tutorials could be found in the Syft repository.
 
 In Syft:
 - [Tutorial with Virtual Machines](https://github.com/OpenMined/PySyft/blob/dev/examples/secure-multi-party-computation/VMs/POC%20-%20Share%20Tensor.ipynb)
