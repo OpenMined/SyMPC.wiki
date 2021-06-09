@@ -1,5 +1,5 @@
 ### [SyMPC](https://github.com/OpenMined/SyMPC/wiki/SyMPC---Secure-Multi-Party-Computation)
-- [RoadMap]((https://github.com/OpenMined/SyMPC/wiki/RoadMap)
+- [RoadMap](https://github.com/OpenMined/SyMPC/wiki/RoadMap)
 - [Team]((https://github.com/OpenMined/SyMPC/wiki/Team)
 - [Tutorials](https://github.com/OpenMined/SyMPC/wiki/Tutorials)
 - [Building Blocks](https://github.com/OpenMined/SyMPC/wiki/Building-Blocks)
