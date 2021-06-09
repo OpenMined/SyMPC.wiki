@@ -7,9 +7,9 @@
       </a>
     </td>
     <td align="center">
-      <a href="https://github.com/gmuraru">
-        <img src="https://ca.slack-edge.com/T6963A864-UP9E2U0KC-55ee9e2dcc39-512" width="170px;" alt="">
-        <br /><sub><b>George Muraru</b></sub></a><br />
+      <a href="https://github.com/aanurraj">
+        <img src="https://ca.slack-edge.com/T6963A864-U0107ADB2EA-96c334e1f7ba-512" width="170px;" alt="">
+        <br/><sub><b>S P Sharan</b></sub/</a><br/>
       </a>
     </td>
     <td align="center">
@@ -59,6 +59,14 @@
       <a href="https://github.com/NiWaRe">
         <img src="https://avatars2.githubusercontent.com/u/13786323?s=460&u=20804e8ec35a6c19d1c5043fb26b1d4c99641e00&v=4" width="170px;" alt="">
         <br/><sub><b>Nicolas Remerscheid</b></sub></a><br/>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/gmuraru">
+        <img src="https://ca.slack-edge.com/T6963A864-UP9E2U0KC-55ee9e2dcc39-512" width="170px;" alt="">
+        <br /><sub><b>George Muraru</b></sub></a><br />
       </a>
     </td>
   </tr>
