@@ -14,9 +14,11 @@ Steps:
 - The shares are:
   - 1. created at the orchestrator and distributed to the parties
   - 2. created directly on the parties using the already shared seeds
+
 ![Phase 2](https://drive.google.com/uc?export=view&id=1JoGz_TxSFK1abjFoVitw47KjeQuvykci)
 
 ### Phase 3
 - Orchestrator can use different operations on the shares
 - The operations are implemented at the `MPCTensor` level
+
 ![Phase 3](https://drive.google.com/uc?export=view&id=1LmU1SeoCJON2qM-aj8E0oSaeFp_wyxcG)
